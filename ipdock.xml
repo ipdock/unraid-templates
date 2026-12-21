@@ -19,7 +19,7 @@
   <Category>Network: Tools: Status:Stable</Category>
   <WebUI/>
   <TemplateURL>https://raw.githubusercontent.com/ipdock/unraid-templates/main/ipdock.xml</TemplateURL>
-  <Icon>https://ipdock.io/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/ipdock/unraid-templates/main/images/ipdock-icon.png</Icon>
   <ExtraParams>--restart=unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
